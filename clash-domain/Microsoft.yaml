@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-11-23 05:38:25 (UTC+8)
+# UPDATED: 2026-11-30 06:31:54 (UTC+8)
 # TYPE: domain
-# TOTAL: 770
+# TOTAL: 771
 payload:
   - '+.azure'
   - '+.bing'
@@ -759,6 +759,7 @@ payload:
   - '+.msn.com.nsatc.net'
   - '+.vip5.afdorigin-prod-am02.afdogw.com'
   - '+.livetileedge.dsx.mp.microsoft.com.edgekey.net'
+  - 'aurora-customization-usw2.lithium.com'
   - 'github-api.arkoselabs.com'
   - 'img-prod-cms-rt-microsoft-com.akamaized.net'
   - 'img-s-msn-com.akamaized.net'

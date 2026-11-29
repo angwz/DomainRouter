@@ -1,9 +1,9 @@
 # NAME: America
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-11-23 05:30:59 (UTC+8)
+# UPDATED: 2026-11-30 06:27:43 (UTC+8)
 # TYPE: domain
-# TOTAL: 1695
+# TOTAL: 1698
 payload:
   - '+.android'
   - '+.java'
@@ -203,6 +203,7 @@ payload:
   - '+.buyaltera.com'
   - '+.bvdinfo.com'
   - '+.cabdirect.org'
+  - '+.cachix.org'
   - '+.cairn.info'
   - '+.calendarserver.org'
   - '+.callhulu.com'
@@ -1359,6 +1360,7 @@ payload:
   - '+.visualstudio.com'
   - '+.visualstudio.eu'
   - '+.visualstudio.net'
+  - '+.vivox.com'
   - '+.vokevr.com'
   - '+.votolia.com'
   - '+.vpro.com'
@@ -1527,6 +1529,7 @@ payload:
   - '+.cbsplaylistserver.aws.syncbak.com'
   - '+.cbsservice.aws.syncbak.com'
   - '+.courier-push-apple.com.akadns.net'
+  - '+.debian.map.fastlydns.net'
   - '+.jstage.jst.go.jp'
   - '+.ncbi.nlm.nih.gov'
   - '+.notary-submissions-prod.s3-accelerate.amazonaws.com'
