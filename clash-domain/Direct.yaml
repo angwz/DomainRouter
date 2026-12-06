@@ -1,9 +1,9 @@
 # NAME: Direct
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-11-30 06:27:16 (UTC+8)
+# UPDATED: 2026-12-07 06:37:16 (UTC+8)
 # TYPE: domain
-# TOTAL: 2000
+# TOTAL: 2005
 payload:
   - '+.java'
   - '+.oracle'
@@ -110,6 +110,8 @@ payload:
   - '+.chaoxing.com'
   - '+.chaoxingv.com'
   - '+.chatglm.cn'
+  - '+.chatterfly.cn'
+  - '+.chatterflycdn.com'
   - '+.chaz.fun'
   - '+.china-ric.com'
   - '+.chinabooktrading.com'
@@ -231,6 +233,7 @@ payload:
   - '+.gitcode.net'
   - '+.gitee.com'
   - '+.gitee.io'
+  - '+.giteeusercontent.com'
   - '+.gneec.com'
   - '+.gneec3.com'
   - '+.gneec4.com'
@@ -515,6 +518,7 @@ payload:
   - '+.wifi.cmcc'
   - '+.wmsjsteam.com'
   - '+.workbuddy.cn'
+  - '+.workbuddy.host'
   - '+.wxsbank.com'
   - '+.xa-bank.com'
   - '+.xiaoaiassist.com'
@@ -582,6 +586,7 @@ payload:
   - '+.cdn.nintendo.net'
   - '+.cdn.ubi.com'
   - '+.cgbchina.com.cn'
+  - '+.chatterfly.tencent.com'
   - '+.china-railway.com.cn'
   - '+.chinaunionpay.com.cn'
   - '+.cib.com.cn'
@@ -2004,4 +2009,4 @@ payload:
   - 'starfish.qd.aliyun.001.qingting.fm'
   - 'starfish.qd.aliyun.005.qingting.fm'
   - 'gs.hdp.ds.lunbocl.ott.cibntv.net'
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'
+  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'

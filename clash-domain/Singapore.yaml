@@ -1,9 +1,9 @@
 # NAME: Singapore
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-11-30 06:31:53 (UTC+8)
+# UPDATED: 2026-12-07 06:43:30 (UTC+8)
 # TYPE: domain
-# TOTAL: 945
+# TOTAL: 952
 payload:
   - '+.sg'
   - '+.1inch.io'
@@ -132,6 +132,9 @@ payload:
   - '+.bybit.biz'
   - '+.bybit.cloud'
   - '+.bybit.com'
+  - '+.bybit.eu'
+  - '+.bybit.kz'
+  - '+.bybit.org'
   - '+.bybitglobal.com'
   - '+.bycbe.com'
   - '+.bycsi.com'
@@ -543,6 +546,8 @@ payload:
   - '+.fescebook.com'
   - '+.fesebook.com'
   - '+.ffacebook.com'
+  - '+.ffbbbdc6d3c353211fe2ba39c9f744cd.com'
+  - '+.ffe390afd658c19dcbf707e0597b846d.de'
   - '+.fgacebook.com'
   - '+.fiat24.com'
   - '+.ficeboock.com'
@@ -877,6 +882,7 @@ payload:
   - '+.unisat.io'
   - '+.uniswap.org'
   - '+.vfat.tools'
+  - '+.vibes.ai'
   - '+.viewbase.com'
   - '+.viewpointsfromfacebook.com'
   - '+.vitalik.ca'
@@ -906,6 +912,7 @@ payload:
   - '+.workplace.com'
   - '+.workplaceusecases.com'
   - '+.worldhack.com'
+  - '+.wsot2022.com'
   - '+.www-facebook.com'
   - '+.wwwfacebok.com'
   - '+.wwwfacebook.com'
