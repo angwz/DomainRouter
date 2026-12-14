@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-07 06:37:52 (UTC+8)
+# UPDATED: 2026-12-14 14:03:19 (UTC+8)
 # TYPE: domain
-# TOTAL: 330
+# TOTAL: 340
 payload:
   - '+.bing'
   - '+.ads-twitter.com'
@@ -184,6 +184,9 @@ payload:
   - '+.pplx.ai'
   - '+.pscp.tv'
   - '+.qoder.com'
+  - '+.qwen.ai'
+  - '+.qwen.com'
+  - '+.qwenlm.ai'
   - '+.renovacionoffice.com'
   - '+.searchgpt.com'
   - '+.segment.io'
@@ -234,6 +237,7 @@ payload:
   - '+.aidemos.meta.com'
   - '+.aisandbox-pa.googleapis.com'
   - '+.aistudio.google.com'
+  - '+.antigravity.google.com'
   - '+.api.microsoftapp.net'
   - '+.api.statsig.com'
   - '+.apis.google.com'
@@ -314,8 +318,13 @@ payload:
   - 'production-openaicom-storage.azureedge.net'
   - 'robinfrontend-pa.googleapis.com'
   - 'servd-anthropic-website.b-cdn.net'
+  - 'aicode.clients.google.com'
+  - 'aicode.clients6.google.com'
+  - 'alkalicore-pa.clients.google.com'
   - 'alkalicore-pa.clients6.google.com'
+  - 'alkalimakersuite-pa.clients.google.com'
   - 'alkalimakersuite-pa.clients6.google.com'
+  - 'antigravity.static.usercontent.goog'
   - 'appsgenaiserver-pa.clients.google.com'
   - 'appsgenaiserver-pa.clients6.google.com'
   - 'daily-cloudcode-pa.sandbox.googleapis.com'
@@ -328,6 +337,7 @@ payload:
   - 'openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net'
   - 'ppl-ai-file-upload.s3.amazonaws.com'
   - 'production-copilot-host-westus.webpubsub.azure.com'
+  - 'webchannel-alkalimakersuite-pa.clients.google.com'
   - 'webchannel-alkalimakersuite-pa.clients6.google.com'
   - 'copilotprodattachments.blob.core.windows.net'
   - 'http-intake.logs.us5.datadoghq.com'

@@ -1,9 +1,9 @@
 # NAME: America
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-07 06:37:52 (UTC+8)
+# UPDATED: 2026-12-14 14:03:20 (UTC+8)
 # TYPE: domain
-# TOTAL: 1698
+# TOTAL: 1702
 payload:
   - '+.android'
   - '+.java'
@@ -447,6 +447,7 @@ payload:
   - '+.freehulu.com'
   - '+.frescolib.org'
   - '+.frontiersin.org'
+  - '+.fsdn.com'
   - '+.ftcdn.net'
   - '+.fundinginstitutional.com'
   - '+.fury.blog'
@@ -1196,6 +1197,7 @@ payload:
   - '+.serialssolutions.com'
   - '+.serverfault.com'
   - '+.servicetalk.io'
+  - '+.sf.net'
   - '+.sg1lib.org'
   - '+.sharif.edu'
   - '+.sharif.ir'
@@ -1228,6 +1230,8 @@ payload:
   - '+.snapcraft.io'
   - '+.snapstore.io'
   - '+.sonatype.org'
+  - '+.sourceforge.com'
+  - '+.sourceforge.net'
   - '+.sourcegraph.com'
   - '+.sourcehut.org'
   - '+.spiedigitallibrary.org'

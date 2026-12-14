@@ -1,9 +1,9 @@
 # NAME: Direct
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-07 06:37:16 (UTC+8)
+# UPDATED: 2026-12-14 14:02:42 (UTC+8)
 # TYPE: domain
-# TOTAL: 2005
+# TOTAL: 2000
 payload:
   - '+.java'
   - '+.oracle'
@@ -402,8 +402,6 @@ payload:
   - '+.qiyou.cn'
   - '+.qq.design'
   - '+.qqgamedesign.com'
-  - '+.qwen.ai'
-  - '+.qwenlm.ai'
   - '+.racknerd.com'
   - '+.rails.cn'
   - '+.rdfybk.com'
@@ -866,7 +864,6 @@ payload:
   - '+.blizzard.gcdn.cloudn.co.kr'
   - '+.cbdstest.download.prss.microsoft.com'
   - '+.collaborate.download.prss.microsoft.com'
-  - '+.collaborateppe.download.prss.microsoft.com'
   - '+.dl.delivery.mp.microsoft.com'
   - '+.dreamspark.download.prss.microsoft.com'
   - '+.dreamsparkuat.download.prss.microsoft.com'
@@ -879,7 +876,6 @@ payload:
   - '+.mpnbenefits.download.prss.microsoft.com'
   - '+.mpnbenefitsrtl.download.prss.microsoft.com'
   - '+.mpnbenefitsrtluat.download.prss.microsoft.com'
-  - '+.msdn.download.prss.microsoft.com'
   - '+.msdprod-ad.download.prss.microsoft.com'
   - '+.msproduct.download.prss.microsoft.com'
   - '+.myvs.download.prss.microsoft.com'
@@ -892,7 +888,6 @@ payload:
   - '+.rsm.download.prss.microsoft.com'
   - '+.software.download.prss.microsoft.com'
   - '+.storecorefulfillment.download.prss.microsoft.com'
-  - '+.surface.download.prss.microsoft.com'
   - '+.surface.downloads.prss.microsoft.com'
   - '+.vlportal.download.prss.microsoft.com'
   - '+.volic.download.prss.microsoft.com'

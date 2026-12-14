@@ -1,9 +1,9 @@
 # NAME: Telegram
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-07 06:43:30 (UTC+8)
+# UPDATED: 2026-12-14 14:09:14 (UTC+8)
 # TYPE: domain
-# TOTAL: 29
+# TOTAL: 28
 payload:
   - '+.cdn-telegram.org'
   - '+.comments.app'
@@ -32,5 +32,4 @@ payload:
   - '+.usercontent.dev'
   - 'api.imem.app'
   - 'api.swiftgram.app'
-  - '7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe'
   - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'

@@ -1,9 +1,9 @@
 # NAME: Proxy
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-07 06:37:51 (UTC+8)
+# UPDATED: 2026-12-14 14:03:19 (UTC+8)
 # TYPE: domain
-# TOTAL: 29934
+# TOTAL: 29945
 payload:
   - '+.adult'
   - '+.amazon'
@@ -4711,6 +4711,7 @@ payload:
   - '+.buycheapbeatsdreuk.com'
   - '+.buydrdrebeatbox.com'
   - '+.buyfast-paysmart.net'
+  - '+.buygpt.pro'
   - '+.buyingfacebooklikes.com'
   - '+.buyitnow.com'
   - '+.buyitnow.net'
@@ -19726,6 +19727,9 @@ payload:
   - '+.qwant.fr'
   - '+.qwant.it'
   - '+.qwapi.com'
+  - '+.qwen.ai'
+  - '+.qwen.com'
+  - '+.qwenlm.ai'
   - '+.qx.net'
   - '+.qxbbs.org'
   - '+.qysg.cc'
@@ -29875,6 +29879,7 @@ payload:
   - 'nbbb1bb7.pmhcjk.com'
   - 'ntp-c.colorado.edu'
   - 'ntp.time.nl'
+  - 'ntp.ufe.cz'
   - 'ntp0.ntp-servers.net'
   - 'ntp1.ntp-servers.net'
   - 'ntp1.time.nl'
@@ -29911,8 +29916,12 @@ payload:
   - 'rsshub.woodland.cafe'
   - 'rsshub2.asailor.org'
   - 'scholar.google.cn'
+  - 'stdtime.gov.hk'
   - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'
   - 'tesla-cdn.thron.com'
+  - 'time.hko.hk'
+  - 'time.nrc.ca'
+  - 'time.ufe.cz'
   - 'translomatic.foxfortmobile.com'
   - 'ut1-time.colorado.edu'
   - 'utcnist.colorado.edu'
@@ -29933,6 +29942,8 @@ payload:
   - 'roovza.inapps.appsflyersdk.com'
   - 'roovza.launches.appsflyersdk.com'
   - 'roovza.skadsdk.appsflyersdk.com'
+  - 'time.chu.nrc.ca'
+  - 'time.smg.gov.mo'
   - 'ubisoft.siteintercept.qualtrics.com'
   - 'wrds-www.wharton.upenn.edu'
   - 'zftksc.cdn-settings.appsflyersdk.com'
