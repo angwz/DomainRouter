@@ -1,9 +1,9 @@
 # NAME: Microsoft
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-14 14:09:15 (UTC+8)
+# UPDATED: 2026-12-21 03:55:04 (UTC+8)
 # TYPE: domain
-# TOTAL: 771
+# TOTAL: 770
 payload:
   - '+.azure'
   - '+.bing'
@@ -775,4 +775,3 @@ payload:
   - 'github-production-repository-image-32fea6.s3.amazonaws.com'
   - 'github-production-upload-manifest-file-7fdce7.s3.amazonaws.com'
   - 'github-production-user-asset-6210df.s3.amazonaws.com'
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'

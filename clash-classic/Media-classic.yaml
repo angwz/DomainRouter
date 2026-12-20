@@ -1,7 +1,7 @@
 # NAME: Media
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-14 14:09:19 (UTC+8)
+# UPDATED: 2026-12-21 03:55:09 (UTC+8)
 # TYPE: classic
 # TOTAL: 44
 # DOMAIN-KEYWORD TOTAL: 28
@@ -40,15 +40,15 @@ payload:
   - PROCESS-NAME,com.viu.phone
   - PROCESS-NAME,com.vuclip.viu
   - PROCESS-NAME,com.amazon.avod.thirdpartyclient
-  - PROCESS-NAME,tv
-  - PROCESS-NAME,music
   - PROCESS-NAME,com.bstar.intl
+  - PROCESS-NAME,com.hktve.viutv
   - PROCESS-NAME,com.hulu.plus
-  - PROCESS-NAME,com.tencent.ibg.joox
   - PROCESS-NAME,com.linecorp.linetv
   - PROCESS-NAME,com.netflix.mediaclient
+  - PROCESS-NAME,com.tencent.ibg.joox
   - PROCESS-NAME,com.twgood.android
+  - PROCESS-NAME,music
+  - PROCESS-NAME,tv
   - PROCESS-NAME,tv.twitch.android.app
-  - PROCESS-NAME,com.hktve.viutv
   - PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
   - PROCESS-NAME,com.disney.disneyplus

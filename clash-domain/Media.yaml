@@ -1,9 +1,9 @@
 # NAME: Media
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-14 14:09:19 (UTC+8)
+# UPDATED: 2026-12-21 03:55:09 (UTC+8)
 # TYPE: domain
-# TOTAL: 11139
+# TOTAL: 11138
 payload:
   - '+.adult'
   - '+.bbc'
@@ -11143,4 +11143,3 @@ payload:
   - 'wshdl.load.cdn.zhanqi.tv'
   - 'disneyplus.com.ssl.sc.omtrdc.net'
   - 'xapp510394368c1000199.f.l.z.lb.core-cdn.net'
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'

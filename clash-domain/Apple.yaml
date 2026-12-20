@@ -1,9 +1,9 @@
 # NAME: Apple
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-14 14:03:20 (UTC+8)
+# UPDATED: 2026-12-21 03:47:02 (UTC+8)
 # TYPE: domain
-# TOTAL: 1560
+# TOTAL: 1559
 payload:
   - '+.apple'
   - '+.100beatscheap.com'
@@ -1564,4 +1564,3 @@ payload:
   - 'e16991.b.akamaiedge.net'
   - 'notary-submissions-prod.s3-accelerate.amazonaws.com'
   - 'notary-submissions-prod.s3.us-west-2.amazonaws.com'
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'

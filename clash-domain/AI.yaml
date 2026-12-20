@@ -1,9 +1,9 @@
 # NAME: AI
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-14 14:03:19 (UTC+8)
+# UPDATED: 2026-12-21 03:47:02 (UTC+8)
 # TYPE: domain
-# TOTAL: 340
+# TOTAL: 350
 payload:
   - '+.bing'
   - '+.ads-twitter.com'
@@ -34,6 +34,7 @@ payload:
   - '+.bingvisualsearch.com'
   - '+.bingworld.com'
   - '+.bluehatnights.com'
+  - '+.bolt.new'
   - '+.cerebras.ai'
   - '+.chat.com'
   - '+.chatbotclaude.com'
@@ -130,6 +131,9 @@ payload:
   - '+.liveperson.net'
   - '+.llama.com'
   - '+.lmstudio.ai'
+  - '+.lovable.app'
+  - '+.lovable.dev'
+  - '+.lovableproject.com'
   - '+.lovart.ai'
   - '+.lpsnmedia.net'
   - '+.magnific.com'
@@ -168,6 +172,7 @@ payload:
   - '+.opal.google'
   - '+.openai.com'
   - '+.openai.org'
+  - '+.openaifoundation.org'
   - '+.openaimerge.com'
   - '+.openart.ai'
   - '+.openclaw.ai'
@@ -196,8 +201,11 @@ payload:
   - '+.spicywriter.com'
   - '+.sprinklesapp.com'
   - '+.stripe.com'
+  - '+.suno.ai'
+  - '+.suno.com'
   - '+.syntx.ai'
   - '+.t.co'
+  - '+.tabbit.ai'
   - '+.talkai.info'
   - '+.tapnow.ai'
   - '+.tellapart.com'
@@ -222,6 +230,9 @@ payload:
   - '+.twttr.net'
   - '+.twvid.com'
   - '+.typesafe.ai'
+  - '+.undetectable.ai'
+  - '+.v0.app'
+  - '+.v0.dev'
   - '+.vibes.ai'
   - '+.vine.co'
   - '+.windsurf.build'
@@ -344,4 +355,3 @@ payload:
   - 'openaiassets.blob.core.windows.net'
   - 'openaicomproductionae4b.blob.core.windows.net'
   - 'self.events.data.microsoft.com'
-  - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
