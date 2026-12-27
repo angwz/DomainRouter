@@ -1,17 +1,15 @@
 # NAME: Microsoft
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-21 03:55:04 (UTC+8)
+# UPDATED: 2026-12-28 04:26:26 (UTC+8)
 # TYPE: domain
-# TOTAL: 770
+# TOTAL: 768
 payload:
   - '+.azure'
   - '+.bing'
   - '+.hotmail'
   - '+.microsoft'
   - '+.office'
-  - '+.onedrive'
-  - '+.onedriveupdater'
   - '+.skype'
   - '+.windows'
   - '+.xbox'

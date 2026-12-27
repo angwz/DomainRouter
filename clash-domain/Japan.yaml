@@ -1,9 +1,9 @@
 # NAME: Japan
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-21 03:55:03 (UTC+8)
+# UPDATED: 2026-12-28 04:26:26 (UTC+8)
 # TYPE: domain
-# TOTAL: 285
+# TOTAL: 274
 payload:
   - '+.amazon'
   - '+.aws'
@@ -31,12 +31,8 @@ payload:
   - '+.aesworkshops.com'
   - '+.aiv-cdn.net'
   - '+.aiv-delivery.net'
-  - '+.akabeesoft2.com'
-  - '+.akabeesoft3.com'
-  - '+.akatsukiworks.com'
   - '+.alexa.com'
   - '+.alexafund.cn'
-  - '+.alicesoft.com'
   - '+.amaaozn.com'
   - '+.amazon-adsystem.com'
   - '+.amazon-fashions.com'
@@ -162,17 +158,14 @@ payload:
   - '+.cloudfront.com'
   - '+.cloudfront.net'
   - '+.containersonaws.com'
-  - '+.cosmiccute.com'
   - '+.createspace.com'
   - '+.dmm-extension.com'
   - '+.dmm.com'
-  - '+.dmm.hk'
   - '+.dmmapis.com'
   - '+.dmmrex.com'
   - '+.elasticbeanstalk.com'
   - '+.gameon-masters.com'
   - '+.gdansk-amazon.com'
-  - '+.hibiki-site.com'
   - '+.im-apps.net'
   - '+.images-amazon.com'
   - '+.imdb.com'
@@ -195,8 +188,6 @@ payload:
   - '+.llnwd.net'
   - '+.media-amazon.com'
   - '+.media-imdb.com'
-  - '+.minori.ph'
-  - '+.navismithapis-cdn.com'
   - '+.nico.ms'
   - '+.niconico.com'
   - '+.nwcdcloud.cn'
@@ -231,12 +222,10 @@ payload:
   - '+.spotilocal.com'
   - '+.ss2.us'
   - '+.ssl-images-amazon.com'
-  - '+.tenco.cc'
   - '+.thinkboxsoftware.com'
   - '+.tospotify.com'
   - '+.ueberamazon.de'
   - '+.wfm.com'
-  - '+.wheel-soft.com'
   - '+.wholecitiesfoundation.org'
   - '+.wholefoods.com'
   - '+.wholefoodsmarket.com'

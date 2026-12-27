@@ -1,44 +1,27 @@
 # NAME: Media
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-21 03:55:09 (UTC+8)
+# UPDATED: 2026-12-28 04:26:28 (UTC+8)
 # TYPE: classic
-# TOTAL: 44
-# DOMAIN-KEYWORD TOTAL: 28
-# PROCESS-NAME TOTAL: 16
+# TOTAL: 28
+# DOMAIN-KEYWORD TOTAL: 14
+# PROCESS-NAME TOTAL: 14
 payload:
-  - DOMAIN-KEYWORD,abematv.akamaized.net
-  - DOMAIN-KEYWORD,anthropic
+  - DOMAIN-KEYWORD,-spotify-com
+  - DOMAIN-KEYWORD,-tiktokcdn-com
   - DOMAIN-KEYWORD,apiproxy-device-prod-nlb
   - DOMAIN-KEYWORD,avoddashs
   - DOMAIN-KEYWORD,bbcfmt
-  - DOMAIN-KEYWORD,claude
-  - DOMAIN-KEYWORD,discovery.uplynk.com
   - DOMAIN-KEYWORD,dualstack.apiproxy
   - DOMAIN-KEYWORD,dualstack.ichnaea-web
-  - DOMAIN-KEYWORD,hamivideo.cdn.hinet.net
-  - DOMAIN-KEYWORD,hbogoasia
-  - DOMAIN-KEYWORD,japonx
-  - DOMAIN-KEYWORD,japronx
   - DOMAIN-KEYWORD,jooxweb-api
   - DOMAIN-KEYWORD,netflixdnstest
-  - DOMAIN-KEYWORD,nivod
   - DOMAIN-KEYWORD,nowtv100
-  - DOMAIN-KEYWORD,olevod
   - DOMAIN-KEYWORD,rthklive
-  - DOMAIN-KEYWORD,spotify
-  - DOMAIN-KEYWORD,tiktokcdn
-  - DOMAIN-KEYWORD,ttvnw
   - DOMAIN-KEYWORD,tvbanywhere
   - DOMAIN-KEYWORD,uk-live
   - DOMAIN-KEYWORD,voddazn
-  - DOMAIN-KEYWORD,youtube
-  - DOMAIN-KEYWORD,-spotify-com
-  - DOMAIN-KEYWORD,-tiktokcdn-com
 
-  - PROCESS-NAME,com.viu.pad
-  - PROCESS-NAME,com.viu.phone
-  - PROCESS-NAME,com.vuclip.viu
   - PROCESS-NAME,com.amazon.avod.thirdpartyclient
   - PROCESS-NAME,com.bstar.intl
   - PROCESS-NAME,com.hktve.viutv
@@ -47,8 +30,9 @@ payload:
   - PROCESS-NAME,com.netflix.mediaclient
   - PROCESS-NAME,com.tencent.ibg.joox
   - PROCESS-NAME,com.twgood.android
+  - PROCESS-NAME,com.viu.pad
+  - PROCESS-NAME,com.viu.phone
+  - PROCESS-NAME,com.vuclip.viu
   - PROCESS-NAME,music
   - PROCESS-NAME,tv
   - PROCESS-NAME,tv.twitch.android.app
-  - PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-  - PROCESS-NAME,com.disney.disneyplus

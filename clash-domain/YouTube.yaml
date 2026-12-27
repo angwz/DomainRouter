@@ -1,9 +1,9 @@
 # NAME: YouTube
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-21 03:55:04 (UTC+8)
+# UPDATED: 2026-12-28 04:26:26 (UTC+8)
 # TYPE: domain
-# TOTAL: 181
+# TOTAL: 179
 payload:
   - '+.youtube'
   - '+.ggpht.cn'
@@ -13,7 +13,6 @@ payload:
   - '+.gvt2.com'
   - '+.withyoutube.com'
   - '+.youtu.be'
-  - '+.youtube-3rd-party.com'
   - '+.youtube-nocookie.com'
   - '+.youtube.ae'
   - '+.youtube.al'
@@ -185,4 +184,3 @@ payload:
   - '+.youtubei.googleapis.com'
   - '+.wide-youtube.l.google.com'
   - '+.youtube-ui.l.google.com'
-  - 'yt3.googleusercontent.com'

@@ -1,9 +1,9 @@
 # NAME: America
 # AUTHOR: Angwz
 # REPO: https://github.com/angwz/DomainRouter
-# UPDATED: 2026-12-21 03:47:02 (UTC+8)
+# UPDATED: 2026-12-28 04:22:15 (UTC+8)
 # TYPE: domain
-# TOTAL: 1735
+# TOTAL: 1736
 payload:
   - '+.android'
   - '+.java'
@@ -1360,6 +1360,7 @@ payload:
   - '+.vagrantcloud.com'
   - '+.vagrantup.com'
   - '+.vaultproject.io'
+  - '+.vercel-analytics.com'
   - '+.vercel-dns.com'
   - '+.vercel-insights.com'
   - '+.vercel-status.com'
@@ -1369,6 +1370,7 @@ payload:
   - '+.vercel.com'
   - '+.vercel.dev'
   - '+.vercel.events'
+  - '+.vercel.link'
   - '+.vercel.live'
   - '+.vercel.pub'
   - '+.vercel.sh'
@@ -1477,7 +1479,6 @@ payload:
   - '+.z-lib.org'
   - '+.z-library.se'
   - '+.z-library.sk'
-  - '+.zed.dev'
   - '+.zeit-world.com'
   - '+.zeit-world.net'
   - '+.zeit-world.org'
